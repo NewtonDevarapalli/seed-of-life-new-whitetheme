@@ -6,7 +6,7 @@
   width: min(1200px, 92vw);
   margin: 0 auto;
   padding: 2rem 0 4rem;
-  color: #f1f3f4;
+  color: #212529;
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
 }
 
@@ -15,15 +15,15 @@
   letter-spacing: 0.2em;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #f1cf7a;
+  color: #0d6efd;
   margin: 0;
 }
 
 .intro {
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.175);
   border-radius: 18px;
   padding: clamp(1.2rem, 3vw, 2rem);
-  background: linear-gradient(130deg, #1f2d35, #12191e);
+  background: linear-gradient(130deg, #ffffff, #f8f9fa);
   display: grid;
   gap: 0.85rem;
 }
@@ -38,7 +38,7 @@
 .intro p {
   margin: 0;
   max-width: 68ch;
-  color: #c3c9cd;
+  color: #495057;
   line-height: 1.6;
 }
 
@@ -73,8 +73,8 @@
 
 .card {
   border-radius: 14px;
-  background: #121b20;
-  border: 1px solid #2a3d47;
+  background: #ffffff;
+  border: 1px solid #dee2e6;
   padding: 1.1rem;
   display: grid;
   gap: 0.55rem;
@@ -83,20 +83,20 @@
 
 .card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
 
 .card h3 {
   margin: 0;
   font-family: Cambria, Georgia, serif;
-  color: #f4f2ed;
+  color: #212529;
   font-size: 1.2rem;
 }
 
 .card p {
   margin: 0;
-  color: #c3c9cd;
+  color: #495057;
   line-height: 1.5;
 }
 
@@ -106,8 +106,8 @@
 
 .pastor-card {
   border-radius: 14px;
-  background: #131b20;
-  border: 1px solid #2a3d47;
+  background: #ffffff;
+  border: 1px solid #dee2e6;
   padding: 1.1rem;
   text-align: center;
   transition: transform 0.22s ease, border-color 0.22s ease;
@@ -115,7 +115,7 @@
 
 .pastor-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
+  border-color: rgba(13, 110, 253, 0.35);
 }
 
 .pastor-card img {
@@ -123,8 +123,8 @@
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #f1cf7a;
-  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+  border: 3px solid #0d6efd;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
 }
 
 .pastor-card h3 {
@@ -134,14 +134,14 @@
 
 .pastor-card p {
   margin: 0;
-  color: #d1d6d9;
+  color: #495057;
 }
 
 .cta-strip {
   margin-top: 2.5rem;
   border-radius: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: linear-gradient(145deg, #1c262d, #0f1519);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: linear-gradient(145deg, #ffffff, #f8f9fa);
   padding: 1.3rem;
   display: grid;
   gap: 1rem;
@@ -168,28 +168,28 @@
 }
 
 .btn-primary {
-  background: #d8b768;
-  color: #141111;
+  background: #0d6efd;
+  color: #ffffff;
 }
 
 .btn-primary:hover {
   transform: translateY(-1px);
-  background: #efcc78;
+  background: #0a58ca;
 }
 
 .btn-secondary {
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  color: #f4f2ed;
+  border: 1px solid #0d6efd;
+  color: #212529;
 }
 
 .btn-secondary:hover {
   transform: translateY(-1px);
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(13, 110, 253, 0.08);
 }
 
 .btn-primary:focus-visible,
 .btn-secondary:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #0d6efd;
   outline-offset: 3px;
 }
 
@@ -210,3 +210,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+

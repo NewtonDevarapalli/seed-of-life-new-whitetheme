@@ -1,14 +1,23 @@
 :host {
   display: block;
-  --bg-900: #0f1618;
-  --bg-800: #162128;
-  --bg-700: #24343d;
-  --accent: #d8b768;
-  --accent-strong: #f1cf7a;
-  --text-main: #f4f2ed;
-  --text-soft: #c8cbcb;
+  --bg-page: #ffffff;
+  --bg-cloud: #f8f9fa;
+  --bg-deep: #e9ecef;
+  --surface: #ffffff;
+  --surface-soft: rgba(255, 255, 255, 0.82);
+  --surface-tint: rgba(232, 244, 255, 0.9);
+  --accent: #0d6efd;
+  --accent-strong: #0a58ca;
+  --accent-soft: #6ea8fe;
+  --text-main: #212529;
+  --text-soft: #495057;
+  --border-soft: rgba(0, 0, 0, 0.175);
+  --shadow-soft: rgba(0, 0, 0, 0.12);
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
-  background: radial-gradient(circle at 10% 5%, #2a3c46 0%, var(--bg-900) 42%, #090d0f 100%);
+  background:
+    radial-gradient(1050px 520px at -8% -6%, rgba(134, 186, 242, 0.4) 0%, transparent 60%),
+    radial-gradient(980px 500px at 108% -8%, rgba(190, 221, 250, 0.62) 0%, transparent 60%),
+    linear-gradient(165deg, var(--bg-page) 0%, var(--bg-cloud) 55%, var(--bg-deep) 100%);
   color: var(--text-main);
 }
 
@@ -32,10 +41,10 @@ section {
   position: relative;
   min-height: 88vh;
   margin-top: 1.25rem;
-  border-radius: 22px;
+  border-radius: 24px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 24px 58px var(--shadow-soft);
 }
 
 .hero-video {
@@ -45,15 +54,15 @@ section {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  filter: brightness(1.12) contrast(1.08) saturate(1.06);
+  filter: brightness(1.08) contrast(1.06) saturate(1.05);
 }
 
 .hero-shade {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 46%, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.16) 58%, rgba(0, 0, 0, 0.28) 100%),
-    linear-gradient(180deg, rgba(7, 11, 14, 0.28) 0%, rgba(7, 11, 14, 0.2) 46%, rgba(7, 11, 14, 0.34) 100%);
+    linear-gradient(102deg, rgba(8, 22, 40, 0.58) 0%, rgba(8, 22, 40, 0.34) 36%, rgba(8, 22, 40, 0.12) 62%, rgba(8, 22, 40, 0.2) 100%),
+    radial-gradient(circle at 82% 50%, rgba(130, 188, 250, 0.12) 0%, rgba(130, 188, 250, 0) 60%);
 }
 
 .hero-content {
@@ -64,13 +73,18 @@ section {
   display: grid;
   gap: 1.25rem;
   margin: clamp(1.5rem, 4vh, 3rem) 0 clamp(1.5rem, 4vh, 3rem) clamp(1rem, 3vw, 2.2rem);
+  border-radius: 20px;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  box-shadow: none;
 }
 
 .eyebrow {
   text-transform: uppercase;
   font-size: 0.78rem;
   letter-spacing: 0.2em;
-  color: var(--accent-strong);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -79,15 +93,16 @@ section {
   font-size: clamp(2rem, 5vw, 4rem);
   line-height: 1.05;
   max-width: 14ch;
-  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.46);
+  color: #f8fbff;
+  text-shadow: 0 10px 28px rgba(3, 10, 18, 0.72);
 }
 
 .hero-copy {
-  color: var(--text-soft);
+  color: rgba(235, 244, 255, 0.95);
   font-size: clamp(1rem, 2vw, 1.2rem);
   line-height: 1.45;
   max-width: 54ch;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 4px 14px rgba(3, 10, 18, 0.62);
 }
 
 .hero-actions {
@@ -102,29 +117,32 @@ section {
   text-decoration: none;
   font-weight: 700;
   border-radius: 999px;
-  padding: 0.78rem 1.35rem;
-  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+  padding: 0.8rem 1.4rem;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .btn-primary {
   background: var(--accent);
-  color: #141111;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(13, 110, 253, 0.25);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
   background: var(--accent-strong);
+  box-shadow: 0 12px 26px rgba(13, 110, 253, 0.32);
 }
 
 .btn-secondary {
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  color: var(--text-main);
-  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(222, 236, 255, 0.72);
+  color: #f7fbff;
+  background: rgba(8, 22, 40, 0.34);
 }
 
 .btn-secondary:hover {
   transform: translateY(-2px);
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(8, 22, 40, 0.5);
+  border-color: rgba(234, 244, 255, 0.86);
 }
 
 .hero-links {
@@ -135,11 +153,16 @@ section {
 }
 
 .hero-links a {
-  color: var(--text-main);
+  color: #eff7ff;
   text-decoration: none;
   font-weight: 600;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  border-bottom: 1px solid rgba(231, 242, 255, 0.62);
   padding-bottom: 0.2rem;
+  text-shadow: 0 3px 10px rgba(3, 10, 18, 0.6);
+}
+
+.hero-links a:hover {
+  color: #b9dcff;
 }
 
 .live-link {
@@ -165,19 +188,20 @@ section {
 }
 
 .location-card {
-  background: linear-gradient(155deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 16px;
+  background: linear-gradient(155deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
   padding: 1.35rem;
   display: grid;
   gap: 0.55rem;
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
 .location-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14);
 }
 
 .location-card h2 {
@@ -213,19 +237,20 @@ section {
 }
 
 .pathway-card {
-  background: #111b20;
-  border: 1px solid #2a3f49;
-  border-radius: 16px;
+  background: linear-gradient(150deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
   padding: 1.3rem;
   display: grid;
   gap: 0.75rem;
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
 .pathway-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
 }
 
 .pathway-card h3 {
@@ -245,7 +270,7 @@ section {
 }
 
 .pathway-card a:hover {
-  color: #ffe4a0;
+  color: #0a58ca;
 }
 
 .final-cta {
@@ -253,12 +278,15 @@ section {
 }
 
 .final-cta-panel {
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 16px;
-  background: linear-gradient(145deg, #1a252c, #10171b);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 86% 14%, rgba(13, 110, 253, 0.12) 0%, transparent 36%),
+    linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
   padding: clamp(1.4rem, 4vw, 2.5rem);
   display: grid;
   gap: 1rem;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
 }
 
 .final-cta-panel h2 {
@@ -274,7 +302,7 @@ section {
 .btn-secondary:focus-visible,
 .pathway-card a:focus-visible,
 .hero-links a:focus-visible {
-  outline: 2px solid #ffffff;
+  outline: 2px solid var(--accent-strong);
   outline-offset: 3px;
 }
 
@@ -299,12 +327,13 @@ section {
     max-width: 640px;
     padding: 1.2rem 1.3rem 1.4rem;
     margin: 1.8rem 1.2rem 2rem;
+    border-radius: 18px;
   }
 }
 
 @media (max-width: 700px) {
   .hero {
-    min-height: 82vh;
+    min-height: 74vh;
   }
 
   .hero-content {
@@ -314,13 +343,18 @@ section {
   }
 
   .hero-video {
-    filter: brightness(1.08) contrast(1.06) saturate(1.04);
+    object-position: 74% center;
+    filter: brightness(1.05) contrast(1.04) saturate(1.02);
   }
 
   .hero-shade {
     background:
-      radial-gradient(circle at 50% 40%, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.2) 60%, rgba(0, 0, 0, 0.38) 100%),
-      linear-gradient(180deg, rgba(8, 12, 14, 0.32) 0%, rgba(8, 12, 14, 0.2) 48%, rgba(8, 12, 14, 0.44) 100%);
+      linear-gradient(180deg, rgba(8, 22, 40, 0.54) 0%, rgba(8, 22, 40, 0.38) 48%, rgba(8, 22, 40, 0.56) 100%),
+      radial-gradient(circle at 50% 44%, rgba(130, 188, 250, 0.12) 0%, rgba(130, 188, 250, 0) 58%);
+  }
+
+  .hero-content {
+    backdrop-filter: none;
   }
 
   .location-strip,
@@ -339,6 +373,14 @@ section {
 }
 
 @media (max-width: 480px) {
+  .hero {
+    min-height: 70vh;
+  }
+
+  .hero-video {
+    object-position: 76% center;
+  }
+
   .hero-actions {
     width: 100%;
     flex-direction: column;
@@ -357,3 +399,6 @@ section {
     transition: none !important;
   }
 }
+
+
+

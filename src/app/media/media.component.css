@@ -6,7 +6,7 @@
   width: min(1200px, 92vw);
   margin: 0 auto;
   padding: 2rem 0 3.5rem;
-  color: #f4f2ed;
+  color: #212529;
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
 }
 
@@ -15,14 +15,14 @@
   letter-spacing: 0.2em;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #f1cf7a;
+  color: #0d6efd;
   margin: 0;
 }
 
 .feature {
   border-radius: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: linear-gradient(140deg, #1b2730, #10181d);
+  border: 1px solid rgba(0, 0, 0, 0.175);
+  background: linear-gradient(140deg, #ffffff, #f8f9fa);
   padding: clamp(1.2rem, 3vw, 2.2rem);
   display: grid;
   gap: 0.85rem;
@@ -36,7 +36,7 @@
 
 .feature p {
   margin: 0;
-  color: #c4cacf;
+  color: #495057;
   line-height: 1.6;
   max-width: 70ch;
 }
@@ -46,14 +46,14 @@
   text-decoration: none;
   border-radius: 999px;
   padding: 0.72rem 1.25rem;
-  background: #d8b768;
-  color: #141111;
+  background: #0d6efd;
+  color: #ffffff;
   font-weight: 700;
 }
 
 .feature a:hover {
   transform: translateY(-1px);
-  background: #efcc78;
+  background: #0a58ca;
 }
 
 .resource-grid {
@@ -65,8 +65,8 @@
 
 .resource-card {
   border-radius: 14px;
-  border: 1px solid #2b3d47;
-  background: #121b20;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
   padding: 1.1rem;
   display: grid;
   gap: 0.65rem;
@@ -75,8 +75,8 @@
 
 .resource-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
 
 .resource-card h2 {
@@ -87,23 +87,23 @@
 
 .resource-card p {
   margin: 0;
-  color: #c4cacf;
+  color: #495057;
   line-height: 1.5;
 }
 
 .resource-card a {
-  color: #f1cf7a;
+  color: #0d6efd;
   text-decoration: none;
   font-weight: 700;
 }
 
 .resource-card a:hover {
-  color: #ffe4a0;
+  color: #0a58ca;
 }
 
 .feature a:focus-visible,
 .resource-card a:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #0d6efd;
   outline-offset: 3px;
 }
 
@@ -112,3 +112,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+

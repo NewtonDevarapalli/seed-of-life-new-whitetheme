@@ -1,12 +1,12 @@
 :root {
-  --sol-bg: #0b1014;
-  --sol-surface-1: #111a1f;
-  --sol-surface-2: #18252d;
-  --sol-border: rgba(255, 255, 255, 0.16);
-  --sol-text: #f4f2ed;
-  --sol-text-soft: #c8ced2;
-  --sol-accent: #d8b768;
-  --sol-accent-strong: #f1cf7a;
+  --sol-bg: #ffffff;
+  --sol-surface-1: #ffffff;
+  --sol-surface-2: #f8f9fa;
+  --sol-border: rgba(0, 0, 0, 0.175);
+  --sol-text: #212529;
+  --sol-text-soft: #6c757d;
+  --sol-accent: #0d6efd;
+  --sol-accent-strong: #0a58ca;
 }
 
 * {
@@ -22,8 +22,8 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 10% 0%, #24343d 0%, transparent 35%),
-    radial-gradient(circle at 90% 10%, #1d2b33 0%, transparent 32%),
+    radial-gradient(circle at 8% 0%, rgba(166, 206, 248, 0.52) 0%, transparent 34%),
+    radial-gradient(circle at 92% 10%, rgba(192, 222, 250, 0.64) 0%, transparent 34%),
     var(--sol-bg);
   color: var(--sol-text);
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
@@ -45,8 +45,8 @@ video {
 }
 
 ::selection {
-  background: rgba(241, 207, 122, 0.35);
-  color: #fff;
+  background: rgba(13, 110, 253, 0.25);
+  color: #052c65;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -62,3 +62,5 @@ video {
     transition-duration: 0.01ms !important;
   }
 }
+
+

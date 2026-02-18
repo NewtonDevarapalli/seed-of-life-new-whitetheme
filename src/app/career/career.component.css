@@ -6,7 +6,7 @@
   width: min(1200px, 92vw);
   margin: 0 auto;
   padding: 2rem 0 3.8rem;
-  color: #f4f2ed;
+  color: #212529;
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
 }
 
@@ -15,14 +15,14 @@
   letter-spacing: 0.2em;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #f1cf7a;
+  color: #0d6efd;
   margin: 0;
 }
 
 .intro {
   border-radius: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: linear-gradient(130deg, #1b2831, #0f161b);
+  border: 1px solid rgba(0, 0, 0, 0.175);
+  background: linear-gradient(130deg, #ffffff, #f8f9fa);
   padding: clamp(1.2rem, 3vw, 2rem);
   display: grid;
   gap: 0.85rem;
@@ -36,7 +36,7 @@
 
 .intro p {
   margin: 0;
-  color: #c3c9cd;
+  color: #495057;
   line-height: 1.6;
   max-width: 70ch;
 }
@@ -65,8 +65,8 @@
 
 .opportunity-card {
   border-radius: 14px;
-  border: 1px solid #2a3d47;
-  background: #111a1f;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
   padding: 1.05rem;
   display: grid;
   gap: 0.6rem;
@@ -75,8 +75,8 @@
 
 .opportunity-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
 
 .opportunity-card h3 {
@@ -87,22 +87,22 @@
 
 .meta {
   margin: 0;
-  color: #f1cf7a;
+  color: #0d6efd;
   font-size: 0.86rem;
   font-weight: 700;
 }
 
 .opportunity-card p {
   margin: 0;
-  color: #c8ced1;
+  color: #495057;
   line-height: 1.5;
 }
 
 .opportunity-card button {
   width: fit-content;
   border: none;
-  background: #d8b768;
-  color: #141111;
+  background: #0d6efd;
+  color: #ffffff;
   font-weight: 700;
   border-radius: 999px;
   padding: 0.56rem 1rem;
@@ -111,7 +111,7 @@
 
 .opportunity-card button:hover {
   transform: translateY(-1px);
-  background: #efcc78;
+  background: #0a58ca;
 }
 
 .modal-backdrop {
@@ -129,8 +129,8 @@
   max-height: 90vh;
   overflow-y: auto;
   border-radius: 14px;
-  border: 1px solid #2a3d47;
-  background: #111a1f;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
   padding: 1.2rem;
   position: relative;
 }
@@ -141,9 +141,9 @@
   top: 0.8rem;
   width: 32px;
   height: 32px;
-  border: 1px solid #4f626c;
+  border: 1px solid #adb5bd;
   background: transparent;
-  color: #f4f2ed;
+  color: #212529;
   border-radius: 50%;
   cursor: pointer;
 }
@@ -162,21 +162,21 @@ form {
 label {
   display: grid;
   gap: 0.35rem;
-  color: #d1d7da;
+  color: #495057;
   font-size: 0.9rem;
 }
 
 label small {
-  color: #ffb8b8;
+  color: #dc3545;
   font-size: 0.8rem;
 }
 
 input,
 textarea {
   border-radius: 8px;
-  border: 1px solid #31454f;
-  background: #0d1418;
-  color: #f4f2ed;
+  border: 1px solid #ced4da;
+  background: #ffffff;
+  color: #212529;
   padding: 0.6rem 0.65rem;
   font-family: inherit;
 }
@@ -188,8 +188,8 @@ textarea {
 .submit-btn {
   margin-top: 0.3rem;
   border: none;
-  background: #d8b768;
-  color: #141111;
+  background: #0d6efd;
+  color: #ffffff;
   font-weight: 700;
   border-radius: 999px;
   padding: 0.7rem 1.1rem;
@@ -198,7 +198,7 @@ textarea {
 
 .submit-btn:hover:not([disabled]) {
   transform: translateY(-1px);
-  background: #efcc78;
+  background: #0a58ca;
 }
 
 .submit-actions {
@@ -230,18 +230,18 @@ textarea {
 
 .submit-status {
   margin: 0.35rem 0 0;
-  color: #a6f3b4;
+  color: #198754;
   font-weight: 600;
 }
 
 .submit-status.error {
-  color: #ffb8b8;
+  color: #dc3545;
 }
 
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #0d6efd;
   outline-offset: 2px;
 }
 
@@ -256,3 +256,6 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+
+

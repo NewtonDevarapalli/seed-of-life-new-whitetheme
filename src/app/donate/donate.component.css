@@ -6,7 +6,7 @@
   width: min(1200px, 92vw);
   margin: 0 auto;
   padding: 2rem 0 3.8rem;
-  color: #f4f2ed;
+  color: #212529;
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
 }
 
@@ -15,15 +15,15 @@
   letter-spacing: 0.2em;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #f1cf7a;
+  color: #0d6efd;
   margin: 0;
 }
 
 .intro {
   border-radius: 18px;
   padding: clamp(1.2rem, 3vw, 2rem);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: linear-gradient(130deg, #1d2830, #10181c);
+  border: 1px solid rgba(0, 0, 0, 0.175);
+  background: linear-gradient(130deg, #ffffff, #f8f9fa);
   display: grid;
   gap: 0.85rem;
 }
@@ -36,7 +36,7 @@
 
 .intro p {
   margin: 0;
-  color: #c3c9cd;
+  color: #495057;
   line-height: 1.6;
   max-width: 65ch;
 }
@@ -44,8 +44,8 @@
 .donate-panel {
   margin-top: 1.3rem;
   border-radius: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: linear-gradient(145deg, #182227, #0e1418);
+  border: 1px solid rgba(0, 0, 0, 0.175);
+  background: linear-gradient(145deg, #ffffff, #f8f9fa);
   padding: 1.15rem;
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
@@ -54,8 +54,8 @@
 
 .qr-box {
   border-radius: 12px;
-  border: 1px solid #2a3a43;
-  background: #11191d;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
   padding: 1rem;
   text-align: center;
   display: grid;
@@ -73,17 +73,17 @@
 
 .qr-box p {
   margin: 0;
-  color: #c7cdd0;
+  color: #495057;
 }
 
 .upi-id {
-  color: #f4f2ed;
+  color: #212529;
 }
 
 .bank-box {
   border-radius: 12px;
-  border: 1px solid #2a3a43;
-  background: #11191d;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
   padding: 1rem;
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
@@ -91,8 +91,8 @@
 .qr-box:hover,
 .bank-box:hover {
   transform: translateY(-3px);
-  border-color: rgba(241, 207, 122, 0.45);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  border-color: rgba(13, 110, 253, 0.35);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
 
 .bank-box h2 {
@@ -110,12 +110,12 @@
 }
 
 .bank-box li {
-  color: #ced4d7;
+  color: #495057;
   line-height: 1.45;
 }
 
 .bank-box li span {
-  color: #f1cf7a;
+  color: #0d6efd;
   font-weight: 700;
   margin-right: 0.2rem;
 }
@@ -135,7 +135,7 @@
 
 .help-text {
   margin-top: 0.9rem;
-  color: #d8dcde;
+  color: #495057;
 }
 
 .wa-help-btn {
@@ -145,19 +145,20 @@
   font-weight: 700;
   border-radius: 999px;
   padding: 0.58rem 1rem;
-  border: 1px solid rgba(37, 211, 102, 0.65);
-  color: #c8ffd9;
-  background: rgba(37, 211, 102, 0.12);
+  border: 1px solid #198754;
+  color: #ffffff;
+  background: #198754;
   display: inline-flex;
 }
 
 .wa-help-btn:hover {
   transform: translateY(-1px);
-  background: rgba(37, 211, 102, 0.2);
+  background: #146c43;
+  border-color: #146c43;
 }
 
 .wa-help-btn:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #0d6efd;
   outline-offset: 2px;
 }
 
@@ -166,3 +167,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+
